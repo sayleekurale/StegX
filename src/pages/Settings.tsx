@@ -160,45 +160,43 @@ const Settings = () => {
               </div>
             </CardContent>
           </Card>
-
-          {/* Founder & Team */}
-          <Card className="glass-card border-cyber-green/20">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2 text-cyber-green">
-                <User className="h-5 w-5" />
-                Founder & Development
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="flex items-start gap-4">
-                <div className="w-16 h-16 rounded-full bg-gradient-to-br from-cyber-blue to-cyber-purple flex items-center justify-center">
-                  <User className="h-8 w-8 text-white" />
-                </div>
-                <div className="flex-1">
-                  <h3 className="font-semibold text-lg">Lovable AI Team</h3>
-                  <p className="text-muted-foreground mb-3">
-                    StegX was developed using Lovable's AI-powered development platform, 
-                    combining human creativity with artificial intelligence to build secure, 
-                    privacy-focused applications.
-                  </p>
-                  <div className="flex gap-3">
-                    <Button variant="outline" size="sm" className="border-cyber-blue/20">
-                      <Github className="h-4 w-4 mr-2" />
-                      Source
-                    </Button>
-                    <Button variant="outline" size="sm" className="border-cyber-purple/20">
-                      <Twitter className="h-4 w-4 mr-2" />
-                      Updates
-                    </Button>
-                    <Button variant="outline" size="sm" className="border-cyber-green/20">
-                      <Mail className="h-4 w-4 mr-2" />
-                      Support
-                    </Button>
-                  </div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
+{/* Founder & Team */}
+<Card className="glass-card border-cyber-green/20">
+  <CardHeader>
+    <CardTitle className="flex items-center gap-2 text-cyber-green">
+      <User className="h-5 w-5" />
+      Founder & Development
+    </CardTitle>
+  </CardHeader>
+  <CardContent className="space-y-4">
+    <div className="flex items-start gap-4">
+      <div className="w-16 h-16 rounded-full bg-gradient-to-br from-cyber-blue to-cyber-purple flex items-center justify-center">
+        <User className="h-8 w-8 text-white" />
+      </div>
+      <div className="flex-1">
+        <h3 className="font-semibold text-lg">StegX Development Team</h3>
+        <p className="text-muted-foreground mb-3">
+          StegX is developed by a dedicated team of developers committed to creating secure, privacy-focused applications. 
+          Our goal is to empower users with advanced steganography features while ensuring maximum data protection.
+        </p>
+        <div className="flex gap-3">
+          <Button variant="outline" size="sm" className="border-cyber-blue/20">
+            <Github className="h-4 w-4 mr-2" />
+            Source
+          </Button>
+          <Button variant="outline" size="sm" className="border-cyber-purple/20">
+            <Twitter className="h-4 w-4 mr-2" />
+            Updates
+          </Button>
+          <Button variant="outline" size="sm" className="border-cyber-green/20">
+            <Mail className="h-4 w-4 mr-2" />
+            Support
+          </Button>
+        </div>
+      </div>
+    </div>
+  </CardContent>
+</Card>
 
           {/* App History */}
           <Card className="glass-card border-primary/20">
